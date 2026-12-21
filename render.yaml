@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: emberwatch-east-africa
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --bind 0.0.0.0:$PORT --timeout 120
+    healthCheckPath: /healthz
+    envVars:
+      - key: FIRMS_MAP_KEY
+        sync: false
+      - key: OPENAQ_KEY
+        sync: false
