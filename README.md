@@ -124,4 +124,4 @@ NASA FIRMS, Copernicus Atmosphere Monitoring Service, Open-Meteo (CC BY 4.0), Op
 MIT. Add a `LICENSE` file to the repo to make this official.
 
 ---
-Built by [Your Name](https://www.linkedin.com/in/your-profile). Feedback and contributions welcome.
+Built by Emmanuel Mutua (https://www.linkedin.com/in/emmanuel-mutua-4140833b3/. Feedback and contributions welcome.
