@@ -5,7 +5,7 @@
 
 EmberWatch turns free satellite and weather data into something people can act on. It tracks fire danger, smoke threat and air quality for 18 cities across East Africa, and shows where the air is forecast to get worse over the next 72 hours.
 
-![EmberWatch](screenshot.png)
+![EmberWatch](screenshot2.png)
 
 ## Features
 
