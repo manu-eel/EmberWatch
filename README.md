@@ -5,7 +5,7 @@
 
 EmberWatch turns free satellite and weather data into something people can act on. It tracks fire danger, smoke threat and air quality for 18 cities across East Africa, and shows where the air is forecast to get worse over the next 72 hours.
 
-> Add a screenshot here: save it in the repo as `screenshot.png` and use `![EmberWatch](screenshot.png)`
+<img src="screenshot.png" alt="EmberWatch map" width="800">
 
 ## Features
 
@@ -121,7 +121,7 @@ NASA FIRMS, Copernicus Atmosphere Monitoring Service, Open-Meteo (CC BY 4.0), Op
 
 ## License
 
-MIT. Add a `LICENSE` file to the repo to make this official.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
-Built by Emmanuel Mutua (https://www.linkedin.com/in/emmanuel-mutua-4140833b3/. Feedback and contributions welcome.
+Built by [Emmanuel Mutua](https://www.linkedin.com/in/emmanuel-mutua-4140833b3/). Feedback and contributions welcome.
